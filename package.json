@@ -1,0 +1,50 @@
+{
+  "name": "agy-plugin-vault",
+  "version": "1.0.0",
+  "description": "Zero-dependency per-workspace plugin whitelist manager (MCP App) for Google Antigravity — isolate domain plugins per workspace without ASAR patches.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lumiofly/agy-plugin-vault.git"
+  },
+  "homepage": "https://github.com/lumiofly/agy-plugin-vault#readme",
+  "bugs": {
+    "url": "https://github.com/lumiofly/agy-plugin-vault/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "plugin.json",
+    "mcp_config.json",
+    "assets/*.svg",
+    "dist/server.mjs",
+    "dist/app.html",
+    "skills/",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:privacy": "node --test test/privacy-audit.test.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "mcp-app",
+    "mcp",
+    "plugin-manager",
+    "workspace",
+    "productivity"
+  ],
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "esbuild": "^0.25.0",
+    "zod": "^3.24.0"
+  }
+}

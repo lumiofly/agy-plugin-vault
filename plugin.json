@@ -1,0 +1,19 @@
+{
+  "name": "agy-plugin-vault",
+  "displayName": "Plugin Vault (Workspace Whitelist)",
+  "version": "1.0.0",
+  "description": "Native Antigravity MCP App for per-workspace plugin whitelisting, mutual-exclusion switching, hash-verified sync, and global-to-vault migration.",
+  "logo": "assets/logo.svg",
+  "license": "MIT",
+  "keywords": [
+    "workspace",
+    "whitelist",
+    "plugin-manager",
+    "mcp-app",
+    "productivity"
+  ],
+  "suggestedPrompts": [
+    "Open the Plugin Vault manager to configure plugins per workspace",
+    "Migrate heavy global plugins into the on-demand Plugin Vault"
+  ]
+}
