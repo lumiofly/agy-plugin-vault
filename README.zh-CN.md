@@ -16,6 +16,14 @@
 
 ---
 
+## 界面预览
+
+| 按工作区视图（深色主题） | 按套件视图（浅色主题） |
+| :---: | :---: |
+| <img src="assets/preview-dark.png" alt="工作区插件白名单 - 按工作区视图（深色）" width="100%" /> | <img src="assets/preview-light.png" alt="工作区插件白名单 - 按套件视图（浅色）" width="100%" /> |
+
+---
+
 ## 核心特性
 
 - **零 ASAR 侵入、更新不掉**：通过 Antigravity 原生插件与 MCP App 协议加载（`global` 侧边栏 + `aux_pane` 辅助面板），客户端版本升级不会覆盖它。

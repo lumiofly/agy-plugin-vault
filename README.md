@@ -16,6 +16,14 @@ English · [简体中文](README.zh-CN.md) · [Security Policy](SECURITY.md) · 
 
 ---
 
+## Preview
+
+| By Workspace (Dark Theme) | By Pack (Light Theme) |
+| :---: | :---: |
+| <img src="assets/preview-dark.png" alt="Plugin Vault - By Workspace (Dark Theme)" width="100%" /> | <img src="assets/preview-light.png" alt="Plugin Vault - By Pack (Light Theme)" width="100%" /> |
+
+---
+
 ## Why This Exists
 
 By default, plugins under `~/.gemini/config/plugins/` load globally across every workspace. When you accumulate specialized plugins (competitive math, reverse engineering, frontend design kits, codebase graph indexers, etc.), keeping them all enabled globally bloats your skill budget and causes unintended triggers across unrelated projects.
